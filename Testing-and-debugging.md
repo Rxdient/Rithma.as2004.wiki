@@ -1,3 +1,5 @@
+score = 0
+
 import answer
 while True:
     answer = input(question 1 a (a/b/c/d)).lower()
