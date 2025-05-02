@@ -1,3 +1,9 @@
+''' 
+This is my quiz about Movie/Movie directors in nz
+
+By Rithma
+'''
+
 #Importing time
 import time
 
