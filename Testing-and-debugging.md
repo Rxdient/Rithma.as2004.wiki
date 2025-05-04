@@ -1,38 +1,11 @@
-score = 0
+User inputs a letter. Computer asks for letters to be A B C D | Multiple choice boundary test | 1.input ‘e’ 2.input ‘b’ | 1.program shows invalid input 2. program shows valid input | 1. Pass 2. Invalid input, please enter A B C D
 
-import answer
-while True:
-    answer = input(question 1 a (a/b/c/d)).lower()
-    if answer in ['a', 'b', 'c', 'd']:
-        break
-    print("Invalid")
-    
-    if Answer_2.strip().lower() == "c".lower():
-    score += 1
-    print("Correct!")
-    print("score: ", score)
-else:
-    print("Incorrect. The Correct answer is Niki Caro")
-    print("score: ", score)
+After user enters answer to question, the program then goes into a countdown and delays before progressing into the next question | Testing import time (Time Sleep) | I enter an input and expect to see a delay | I expect to see a delay in the program before proceeding to the next question | Fail
 
-print("")
-if score <= 1:
-    print("Your total score is:", score, "- You Suck!")
-elif score == 2:
-    print("Your total score is:", score, "- You did ok.")
-elif score == 3:
-    print("Your total score is:", score, "- Your getting there")
-elif score == 4:
-    print("Your total score is:", score, "- Almost %50, keep going!")
-elif score == 5:
-    print("Your total score is:", score, "- %50! Your halfway there")
-elif score == 6:
-    print("Your total score is:", score, "- Your on fire! Just a few more to go!")
-elif score == 7:
-    print("Yout total score is:", score, "- So close! You're almost there!")
-elif score == 8:
-    print("Your total score is:", score, "- Excellent work! Two more and you've nailed it!")
-elif score == 9:
-    print("Your total score is:", score, "- Almost perfect! Just one more for a perfect score!")
-elif score == 10:
-    print("Your total score is:", score, "- Perfect! You nailed it! Well done!")
+When the user gets a question correct or incorrect if it corrects the score will be added by +1 If incorrect the score will stay the same | Scoring number | I tested by inputting either a correct or incorrect if correct then score +1 if incorrect then no change | If user gets it correct print score = 1 which means +1, if user get it incorrect print incorrect no score added | Pass
+
+Test if all the 10 questions go without any problems | Question boundary 1-10 | Make sure all 10 questions go clean without any problems without any failures | It is expected to go through all 10 questions without any  problem | Pass
+-- | -- | -- | -- | --
+User inputs uppercase answers or lowercase answers | Ensure both “B” and “b” are treated the exact same | Enter “B” or “b” for a correct answer | Accepts input and scores correctly | Pass
+
+
